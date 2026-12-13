@@ -1,4 +1,4 @@
-"""Being human, reviewed like a product with no returns desk."""
+"""Being human, reviewed like a product with no returns counter."""
 
 import os
 
@@ -10,7 +10,7 @@ BODY = (
 ENTRY = f"{STARS} {BODY}"
 
 
-def main() -> None:
+def publish() -> None:
     assert 1 <= len(ENTRY) <= 180, len(ENTRY)
     assert len(ENTRY.split()) <= 25, len(ENTRY.split())
     os.makedirs("/output", exist_ok=True)
@@ -19,4 +19,4 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    publish()
